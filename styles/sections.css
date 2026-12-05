@@ -25,6 +25,7 @@ section.skills-section {
 
 section.projects-section {
   background-color: var(--md-sys-color-surface-container);
+  border-top: 1px solid rgba(141, 145, 153, 0.08);
 }
 
 section.certifications-section {
